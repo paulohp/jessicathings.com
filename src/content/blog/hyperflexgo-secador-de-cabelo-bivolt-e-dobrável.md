@@ -12,8 +12,6 @@ tags:
   - secadorbivolt
   - AIMIKE
 ---
-
-
 Olá meus amores, tudo bem com vocês?! No post de hoje vamos falar do novo secador "HyperFlexGo" da AIMIKE, marca de ferramentas de cabelo. É um secador bivolt e potente para você que viaja muito pelo mundo.
 
 * Bivolt 100 a 240v
@@ -47,8 +45,6 @@ O HyperFlex Go libera íons de plasma para ajudar a reduzir a estática e suaviz
 
 ![](https://res.cloudinary.com/dnk8j20ch/image/upload/v1790580883/Captura_de_Tela_2026-09-28_a%CC%80s_09.30.34_lluf3v.png)
 
-
-
-https://youtu.be/heVtdP63HxU?si=_Dv1oIS4iv24zu3q
+<iframe width="560" height="315" src="https://www.youtube.com/embed/heVtdP63HxU?si=_Dv1oIS4iv24zu3q" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 https://youtu.be/c6e4ajb0WrY?si=h1tJgCEzBGFDTdDp
