@@ -47,4 +47,8 @@ O HyperFlex Go libera íons de plasma para ajudar a reduzir a estática e suaviz
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/heVtdP63HxU?si=_Dv1oIS4iv24zu3q" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
+
+
+
+
 <iframe width="560" height="315" src="https://www.youtube.com/embed/c6e4ajb0WrY?si=93pJgg6bZRdA7xnY" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
