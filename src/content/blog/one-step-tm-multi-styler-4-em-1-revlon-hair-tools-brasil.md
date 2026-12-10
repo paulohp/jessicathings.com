@@ -75,8 +75,6 @@ Mais potência, cabeçote removível que vira secador, e ainda mais fácil de gu
 
 ![](https://res.cloudinary.com/dnk8j20ch/image/upload/v1796904304/r03_tgjsjo.png)
 
-
-
 **Obs.: Sem os acessórios, a base funciona como secador, ideal para fazer uma pré-secagem nos cabelos antes da modelagem**
 
 ![](https://res.cloudinary.com/dnk8j20ch/image/upload/v1782713534/Captura_de_Tela_2026-06-29_a%CC%80s_08.08.07_bmeid2.png)
@@ -97,7 +95,9 @@ Mais potência, cabeçote removível que vira secador, e ainda mais fácil de gu
 
 #### ONDE COMPRAR:
 
-**Mercado Livre:** https://meli.la/2st64zY - https://meli.la/15HZhb6 - https://meli.la/13EYGQ8
+**Mercado Livre:** <https://meli.la/1vFF9cL> - <https://meli.la/2zMjepg> - <https://meli.la/1xVi74Z>
+
+**Shopee:**[ https://s.shopee.com.br/6L6ftuhiBe](https://s.shopee.com.br/6L6ftuhiBe) - <https://s.shopee.com.br/9zzyGfCA8u>
 
 **Amazon:** https://link.amazon/B01lLYVFe
 
